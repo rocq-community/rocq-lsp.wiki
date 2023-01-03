@@ -7,3 +7,5 @@ Welcome to the coq-lsp wiki! For now, we use this wiki mostly to track meeting n
 - Diagnostics vs Proof Assistants (c.f https://github.com/ejgallego/coq-lsp/pull/129)
 - Build / vendoring setup (c.f. https://github.com/ejgallego/coq-lsp/pull/82#issuecomment-1366963101)
 - HCI testing and design (c.f. https://github.com/ejgallego/coq-lsp/issues/132)
+- Coq Pane / Workspace
+- Search
