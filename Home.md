@@ -1,4 +1,4 @@
-Welcome to the `coq-lsp` wiki!
+Welcome to the `coq-lsp` wiki! For now, we use this wiki mostly to track meeting notes; see the repository for documentation on the protocol.
 
 ## Developers and users meeting
 
