@@ -12,3 +12,6 @@
 - HCI testing and design (c.f. https://github.com/ejgallego/coq-lsp/issues/132)
 - Coq Pane / Workspace
 - Search
+- LSP Testing (fakeide style) (Ali)
+- System Requirements (Ali)
+  + We should warn users that using coq-lsp will be slightly heavier than regular coqc and give them a memory usage heuristic.
