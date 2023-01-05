@@ -1,6 +1,7 @@
 ### When and Where
 
 - https://rdv2.rendez-vous.renater.fr/coq-lsp
+- Monday January 9th, 5pm Paris time (tentative)
 
 ### Topics
 
@@ -15,3 +16,4 @@
 - LSP Testing (fakeide style) (Ali)
 - System Requirements (Ali)
   + We should warn users that using coq-lsp will be slightly heavier than regular coqc and give them a memory usage heuristic.
+- Goals for 2.0
