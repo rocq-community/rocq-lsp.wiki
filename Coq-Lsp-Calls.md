@@ -16,4 +16,5 @@
 - LSP Testing (fakeide style) (Ali)
 - System Requirements (Ali)
   + We should warn users that using coq-lsp will be slightly heavier than regular coqc and give them a memory usage heuristic.
-- Goals for 2.0
+- Integration with the build system(s)
+- Goals for 0.2
