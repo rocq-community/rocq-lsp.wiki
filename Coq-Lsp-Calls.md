@@ -1,6 +1,7 @@
 ### When and Where
 
-- https://rdv2.rendez-vous.renater.fr/coq-lsp
+- https://rdv2.rendez-vous.renater.fr/coq-lsp 
+  Update, renater login seems broken, we meeting instead at https://wesleyan.zoom.us/j/94445291653?pwd=d1Y3enFZVW83b3lxaUZuczFIY0szZz09
 - Monday January 9th, 5pm Paris time (tentative)
 
 ### Topics
