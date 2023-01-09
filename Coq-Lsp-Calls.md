@@ -20,3 +20,12 @@
   + We should warn users that using coq-lsp will be slightly heavier than regular coqc and give them a memory usage heuristic.
 - Integration with the build system(s)
 - Goals for 0.2
+
+### Notes for first meeting (09/01/2023)
+
+- Add more on HCI and feedback from users (Ali)
+  Maybe add a suggestion box to Coq panel?
+- Code actions and hover, two points:
+  - however for now locates the full sentence, you need an AST refiner (or a span refiner)
+
+
