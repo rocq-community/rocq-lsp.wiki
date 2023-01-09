@@ -6,7 +6,8 @@
 ### Topics
 
 - General presentation, methodology, and roadmap
-- Versioning / compat policy
+- Organization of calls, development
+- Versioning / compat / release policy
   + Also, what is our base support targets for vscode, node, and Ocaml versions (c.f. https://github.com/ejgallego/coq-lsp/pull/135)
 - Diagnostics vs Proof Assistants (c.f https://github.com/ejgallego/coq-lsp/pull/129)
 - Build / vendoring setup (c.f. https://github.com/ejgallego/coq-lsp/pull/82#issuecomment-1366963101)
