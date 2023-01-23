@@ -7,5 +7,5 @@
 
 ### Calls
 
-- [Coq LSP Call 09/01/2023](Call_23_01_2023.md)
+- [Coq LSP Call 23/01/2023](Call_23_01_2023.md)
 - [Coq LSP Call 09/01/2023](Call_09_01_2023.md)
