@@ -1,7 +1,7 @@
 ### When and Where
 
 - https://rdv2.rendez-vous.renater.fr/coq-lsp
-- Monday, 5pm Paris time (tentative)
+- Mondays, 5pm Paris time (tentative)
 
 ### Next Calls
 
