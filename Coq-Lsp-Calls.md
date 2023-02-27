@@ -5,8 +5,6 @@
 
 ### Next Calls
 
-**note**: due to ITP deadline, next call will be on **Thu** Feb 23st, 2pm Paris time.
-
 - [Coq LSP Call 27/02/2023](Call-27-02-2023)
 - [Coq LSP Call 06/03/2023](Call-06-03-2023)
 
