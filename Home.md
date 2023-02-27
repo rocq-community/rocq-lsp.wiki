@@ -2,7 +2,7 @@ Welcome to the `coq-lsp` wiki! For now, we use this wiki mostly to track meeting
 
 ## Developers and users meeting
 
-[Coq LSP Calls](Coq-Lsp-Calls)
+See [Coq LSP Calls](Coq-Lsp-Calls) for schedule.
 
 We aim to meet often to discuss about `coq-lsp` development, see the [Coq LSP Calls](Coq-Lsp-Calls) pages for more details.
 
