@@ -5,7 +5,7 @@
 
 ### Next Calls
 
-- [Coq LSP Call 24/04/2023](Call-24-04-2023)
+- [Coq LSP Next Call](September-2023-Call)
 
 ### Calls
 
