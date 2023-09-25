@@ -1,7 +1,7 @@
 ### When and Where
 
 - Where: https://rdv2.rendez-vous.renater.fr/coq-lsp
-- When: https://framadate.org/NxEX8SaBW2xwj9fs
+- When: 5pm CET, Monday 25th September, 2023
 
 ### Agenda
 
