@@ -17,3 +17,7 @@
 - organizing better the several jsCoq / coq-lsp components
 
 ### Notes
+
+**Attending:** Bhakti and Emilio
+
+- discussed about coq-lsp and project ideas
