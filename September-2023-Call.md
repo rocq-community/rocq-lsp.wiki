@@ -10,8 +10,10 @@
 
 ### Candidate topics
 
-- extension API 
-- moving from github.com/ejgallego
+- extension API (client)
+- extension API (server)
+- moving from github.com/ejgallego to a different place
 - Web Worker https://github.com/ejgallego/coq-lsp/pull/433
+- organizing better the several jsCoq / coq-lsp components
 
 ### Notes
