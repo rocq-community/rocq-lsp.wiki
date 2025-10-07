@@ -9,4 +9,4 @@ No call planned.
 
 ### Calls
 
-See also past [Rocq Lsp Calls](Coq-Lsp-Calls)
+See also past [Coq Lsp Calls](Coq-Lsp-Calls)
