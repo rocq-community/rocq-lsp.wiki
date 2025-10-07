@@ -3,9 +3,7 @@
 - https://rdv2.rendez-vous.renater.fr/coq-lsp
 - Mondays, 5pm Paris time (tentative)
 
-### Next Calls
-
-- [Coq LSP Next Call](Winter-2023-Call)
+See [Rocq LSP Calls](Rocq-Lsp-Calls) instead.
 
 ### Calls
 
